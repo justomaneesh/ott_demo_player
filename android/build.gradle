@@ -4,7 +4,9 @@ buildscript {
         minSdkVersion = 24
         compileSdkVersion = 36
         targetSdkVersion = 36
-        ndkVersion = "27.1.12297006"
+        // React Native 0.83 is currently more stable with NDK 26.x
+        // If you don't have this NDK installed, add it from the Android SDK Manager.
+        ndkVersion = "26.1.10909125"
         kotlinVersion = "2.1.20"
     }
     repositories {
